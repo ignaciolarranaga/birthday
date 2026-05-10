@@ -53,6 +53,8 @@ partyDateTime: "2026-09-12T21:00:00-03:00"
 
 Guardá las fotos en `assets/img`.
 
+El proyecto ya incluye imágenes editoriales de ejemplo para que la página publicada no quede vacía. No son fotos reales de Julieta; son placas visuales reemplazables.
+
 Archivos recomendados:
 
 - `julieta-hero.jpg`
@@ -167,6 +169,8 @@ En `index.html`, sección `Música / Playlist`, podés:
 
 Los archivos locales van en `assets/audio`.
 
+El archivo `assets/audio/playlist-preview.mp3` es un audio sintético de ejemplo y se puede reemplazar.
+
 ## Configurar video
 
 En `index.html`, sección `Video`, reemplazá el placeholder por:
@@ -176,6 +180,8 @@ En `index.html`, sección `Video`, reemplazá el placeholder por:
 - embed de Vimeo
 
 Si el video contiene un mensaje importante, agregá subtítulos o transcripción.
+
+El archivo `assets/video/julieta-video.mp4` es un video editorial de ejemplo y se puede reemplazar.
 
 ## Privacidad
 

@@ -18,6 +18,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://ignaciolarranaga.github.io/birthday/">
 
+    <link rel="icon" type="image/png" href="assets/img/favicon.png">
     <link rel="stylesheet" href="assets/css/styles.css">
   </head>
   <body>
@@ -44,12 +45,8 @@
     <main id="contenido">
       <section class="hero section" id="hero" aria-labelledby="hero-title">
         <div class="hero-media" aria-label="Foto principal de Julieta">
-          <!-- Reemplazar este bloque por una imagen real si se desea:
-          <img src="assets/img/julieta-hero.jpg" alt="Julieta Guillenea sonriendo">
-          -->
-          <div class="photo-placeholder photo-placeholder--hero" role="img" aria-label="Espacio para foto principal de Julieta">
-            <span>Foto principal</span>
-          </div>
+          <!-- Imagen editorial de ejemplo. Reemplazar por una foto real de Julieta cuando esté disponible. -->
+          <img class="hero-photo" src="assets/img/julieta-hero.jpg" alt="Placa editorial de los 15 de Julieta Guillenea">
         </div>
         <div class="hero-content">
           <p class="eyebrow">Mis 15</p>
@@ -286,11 +283,11 @@
             <p>Reemplazá estos espacios por fotos reales en <code>assets/img</code>.</p>
           </div>
           <div class="gallery-grid">
-            <div class="photo-placeholder" role="img" aria-label="Foto de Julieta 1"><span>Foto 1</span></div>
-            <div class="photo-placeholder tall" role="img" aria-label="Foto de Julieta 2"><span>Foto 2</span></div>
-            <div class="photo-placeholder" role="img" aria-label="Foto de Julieta 3"><span>Foto 3</span></div>
-            <div class="photo-placeholder wide" role="img" aria-label="Foto de Julieta 4"><span>Foto 4</span></div>
-            <div class="photo-placeholder" role="img" aria-label="Foto de Julieta 5"><span>Foto 5</span></div>
+            <img class="gallery-photo" src="assets/img/julieta-01.jpg" alt="Imagen editorial de ejemplo para la galería de Julieta">
+            <img class="gallery-photo tall" src="assets/img/julieta-02.jpg" alt="Imagen vertical de ejemplo para la galería de Julieta">
+            <img class="gallery-photo" src="assets/img/julieta-03.jpg" alt="Imagen editorial de ejemplo de Le Soleil">
+            <img class="gallery-photo wide" src="assets/img/julieta-04.jpg" alt="Imagen horizontal de ejemplo para una noche especial">
+            <img class="gallery-photo" src="assets/img/julieta-05.jpg" alt="Imagen editorial de agradecimiento para la galería">
           </div>
         </div>
       </section>
@@ -340,12 +337,10 @@
           <div class="media-card">
             <!-- Reemplazar por embed de Spotify o link real de playlist. No usar autoplay agresivo. -->
             <a class="button button-primary full" href="https://open.spotify.com/" target="_blank" rel="noopener">Abrir playlist</a>
-            <!-- Audio local opcional:
             <audio controls preload="metadata">
               <source src="assets/audio/playlist-preview.mp3" type="audio/mpeg">
               Tu navegador no puede reproducir este audio.
             </audio>
-            -->
           </div>
         </div>
       </section>
@@ -357,12 +352,11 @@
             <h2 id="video-title">Un mensaje especial</h2>
             <p class="lead">Espacio reservado para un video de Julieta o un recuerdo familiar.</p>
           </div>
-          <div class="video-placeholder">
-            <span>Video</span>
-            <!-- Reemplazar por video local, YouTube o Vimeo.
-              Si el video contiene información importante, sumar subtítulos o transcripción.
-            -->
-          </div>
+          <video class="video-frame" controls preload="metadata" poster="assets/img/og-julieta-15.jpg">
+            <source src="assets/video/julieta-video.mp4" type="video/mp4">
+            Tu navegador no puede reproducir este video.
+          </video>
+          <!-- Si el video real contiene información importante, sumar subtítulos o transcripción. -->
         </div>
       </section>
 
