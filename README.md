@@ -4,6 +4,8 @@ Sitio web estático para la invitación a los 15 de Julieta Guillenea.
 
 Está pensado para compartir por WhatsApp, funcionar gratis en GitHub Pages y editarse sin backend, sin base de datos y sin build step.
 
+URL pública esperada: `https://ignaciolarranaga.github.io/birthday/`
+
 ## Estructura
 
 ```text
